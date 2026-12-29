@@ -99,5 +99,4 @@ Runs b1 and b2 raised number 7 as an open question, and d2 did the same with num
 - Counting the existing problems wasn't planned before the first runs. Prompt A never asks for problems, and there may be more than these 11.
 - The requirements cover every seeded bug. Real requirements usually leave things out.
 - The bugs were seeded, not collected from real incidents.
-- The app, requirements, bug lists and scripts were made with Claude's help. A Claude agent may find these bugs easier than bugs from another source.
 - The tests run in jsdom, not a real browser, so layout and visual bugs are out of scope.
