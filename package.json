@@ -1,0 +1,25 @@
+{
+  "name": "react-test-eval",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "setup": "npm ci && npm ci --prefix app",
+    "check": "node scripts/check-bugs.mjs",
+    "lock": "node scripts/check-bugs.mjs --lock",
+    "agent": "node scripts/agent.mjs",
+    "score": "node scripts/score.mjs",
+    "report": "node scripts/report.mjs",
+    "confirm": "node scripts/confirm.mjs"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.78.0"
+  }
+}

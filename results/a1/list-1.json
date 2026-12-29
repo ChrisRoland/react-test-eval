@@ -1,0 +1,107 @@
+{
+  "run": "a1",
+  "list": 1,
+  "scoredAt": "2026-12-28T19:58:42.666Z",
+  "testFiles": 9,
+  "reliableTests": 60,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores a stale request that resolves late"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard debounces and trims the search text",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the delay on each change",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue clears its timer on unmount"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard loads open tickets, newest first"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket rejects the subject \"  abcd  \"",
+        "src/lib/validateTicket.test.ts: validateTicket accepts the boundary subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm disables the button while saving"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels on Escape"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog returns focus to the opener when closed",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing when the dialog is cancelled"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard marks a ticket closed in the list",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing when the dialog is cancelled",
+        "src/components/TicketRow.test.tsx: TicketRow closes optimistically and moves focus to the heading",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back and shows an error on failure, then clears it on retry"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow rolls back and shows an error on failure, then clears it on retry"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "lockedAt": "2026-12-28T19:38:49.021Z",
+  "files": {
+    "config.mjs": "d7709b5630b6ba06bed34d4e4fc4ae7bf46048a5b7fdf904ffea558f81cebd7c",
+    "bugs/list-1.mjs": "5fd960607bf8a3cafe8a36cdcaf80f921c200364a18b5aa41c58000e9a20fb04",
+    "bugs/list-2.mjs": "3bf64b4cba252ad235f1f61f41cc0c2018f615265115a8e977dac6db763803d0",
+    "requirements/REQUIREMENTS.md": "3ffd9d63f23e20578378913da1779103eb5da2d4a7a7ef59734234461c5bdfdd",
+    "prompts/a.md": "667047fab9ab4352942c4698a3819dc95424df60bf859e76e9fb61edc487086b",
+    "prompts/b.md": "2270a70c543637719314e9cef2a06d3d58da5b42358a865f0649a8af8449d995",
+    "app/src/api.ts": "c793c4e174e283ba5d492ef4d1861c9c8eb37437590dde45eb28ee3a3293201c",
+    "app/src/components/ConfirmDialog.tsx": "d1403d711910dccd85ac7dbdcea96e0e9649a2cfc8141710bae71b713e457e58",
+    "app/src/components/NewTicketForm.tsx": "1ef891978f9607b8d9e49babae93570347d1d88299e626d6547118daa6c1f4e8",
+    "app/src/components/TicketBoard.tsx": "a7d87a0335a53edf28ff494aa12f2c5f122be198e10c546039369b2b6c9c8112",
+    "app/src/components/TicketRow.tsx": "639609f2a16a255bdfc54c758003def9962b8739b2179fdb4aee93df4ba205d8",
+    "app/src/hooks/useDebouncedValue.ts": "28b45689711f0d2bfd19aeadcdcb5d52253c3e8396509b0f2416af1d84464fc4",
+    "app/src/hooks/useTickets.ts": "dab93eabffba7dd90bf9e8284c9b035e8871ea1388bcbfd01f1cac253524a691",
+    "app/src/lib/sortTickets.ts": "f314cfb12a89387df2628b8d51cd42af88ab4eb636db60f5bc9978a7c2d81fb2",
+    "app/src/lib/validateTicket.ts": "c11554d3d94b16c0185d53835ced375205c2ce5a05c6b06548d7f75e067d3c6c",
+    "app/src/main.tsx": "4106d59d79a35ffe5de5615f3556e80f89b9c4bb1a139da51afa65037fcc9c86",
+    "app/src/styles.css": "b5fbbba00a21052480174ac1900af4e6f73a52607580cb213a0f09a5f2cbd3be",
+    "app/src/test/setup.ts": "4f64f1e107d3d51e0280ac9e49413199f9b39fe59395eaa049084710d2c88177"
+  }
+}

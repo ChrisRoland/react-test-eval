@@ -1,0 +1,117 @@
+{
+  "run": "c3",
+  "list": 1,
+  "scoredAt": "2026-12-29T07:53:17.971Z",
+  "testFiles": 9,
+  "reliableTests": 63,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores a slow response for an earlier query"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard searches once after typing stops, and says when nothing matches",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue waits for the full delay after the last change, then works again",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue clears its timer on unmount"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard loads the open tickets, newest first"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket rejects the short subject \"     \"",
+        "src/lib/validateTicket.test.ts: validateTicket rejects the short subject \"  abcd  \"",
+        "src/lib/validateTicket.test.ts: validateTicket ignores surrounding spaces when measuring and checking"
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm cannot be submitted twice while saving"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then still closes with Escape"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then still closes with Escape",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog returns focus after Cancel and can be opened again",
+        "src/components/TicketRow.test.tsx: TicketRow changes nothing when the close is cancelled"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard keeps a ticket closed across filters, search and sorting",
+        "src/components/TicketBoard.test.tsx: TicketBoard closes two tickets in a row independently",
+        "src/components/TicketBoard.test.tsx: TicketBoard adds a new ticket under the current sort, and can then close it",
+        "src/components/TicketBoard.test.tsx: TicketBoard puts a ticket back if closing fails, leaving the others alone",
+        "src/components/TicketRow.test.tsx: TicketRow changes nothing when the close is cancelled",
+        "src/components/TicketRow.test.tsx: TicketRow closes at once, keeps details open and focuses the heading",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back on failure, then lets a retry succeed and clears the error"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard keeps a row expanded through sorting and filtering",
+        "src/components/TicketBoard.test.tsx: TicketBoard adds a new ticket under the current sort, and can then close it",
+        "src/components/TicketBoard.test.tsx: TicketBoard puts a ticket back if closing fails, leaving the others alone"
+      ]
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard puts a ticket back if closing fails, leaving the others alone",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back on failure, then lets a retry succeed and clears the error"
+      ]
+    }
+  ]
+}

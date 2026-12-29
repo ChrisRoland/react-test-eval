@@ -1,0 +1,19 @@
+{
+  "run": "b2",
+  "startedAt": "2026-12-29T06:58:07.035Z",
+  "claudeCode": "2.1.358 (Claude Code)",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "effort": "medium",
+  "minutes": 2.9,
+  "turns": 43,
+  "inputTokens": 428054,
+  "outputTokens": 27296,
+  "estimatedCostUsd": 0.52,
+  "refused": [
+    "Bash: cd src; for f in main.tsx api.ts test/setup.ts components/*.tsx hooks/*.ts lib/*.ts; do echo \"=== $f\"; cat -n $f; done; cat ../vite.config.ts ../tsconfig.json; cd ..; npm test 2>&1 | tail -20",
+    "Bash: npm test -- src/components/TicketBoard.test.tsx -t \"reloads the list\" 2>&1 | grep -n -B3 -A8 -E 'Unable|3 tickets|status|tickets$' | head -90"
+  ],
+  "sawTestKit": false
+}

@@ -1,0 +1,104 @@
+{
+  "run": "a2",
+  "list": 2,
+  "scoredAt": "2026-12-29T08:06:24.578Z",
+  "testFiles": 9,
+  "reliableTests": 76,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L2-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores a failure for an outdated query"
+      ]
+    },
+    {
+      "id": "L2-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard debounces and trims the search"
+      ]
+    },
+    {
+      "id": "L2-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard offers a retry when loading fails",
+        "src/hooks/useTickets.test.ts: useTickets recovers when reloaded after a failure"
+      ]
+    },
+    {
+      "id": "L2-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket validates the subject \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+        "src/lib/validateTicket.test.ts: validateTicket validates the subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L2-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm keeps the values and allows a retry after a failure"
+      ]
+    },
+    {
+      "id": "L2-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside the dialog"
+      ]
+    },
+    {
+      "id": "L2-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm shows all errors and focuses the subject"
+      ]
+    },
+    {
+      "id": "L2-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm shows all errors and focuses the subject"
+      ]
+    },
+    {
+      "id": "L2-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/sortTickets.test.ts: sortTickets orders by priority, then newest within a priority"
+      ]
+    },
+    {
+      "id": "L2-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow clears the error when closing is retried"
+      ]
+    }
+  ]
+}

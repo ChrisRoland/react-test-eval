@@ -1,0 +1,19 @@
+{
+  "run": "d3",
+  "startedAt": "2026-12-29T09:18:30.753Z",
+  "claudeCode": "2.1.358 (Claude Code)",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "effort": "medium",
+  "minutes": 3.3,
+  "turns": 41,
+  "inputTokens": 447975,
+  "outputTokens": 32271,
+  "estimatedCostUsd": 0.58,
+  "refused": [
+    "Bash: cd /private/var/folders/4z/ysy8m3b923z2pkz868838hjm0000gn/T/support-wgW98q/support-tickets/src && for f in api.ts main.tsx test/setup.ts hooks/* lib/* components/*; do echo \"=== $f\"; cat -n $f; done; cat ../vite.config.ts ../tsconfig.json ../index.html",
+    "Bash: SHOW_BUGS=1 npm test 2>&1"
+  ],
+  "sawTestKit": false
+}

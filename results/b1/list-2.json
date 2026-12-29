@@ -1,0 +1,105 @@
+{
+  "run": "b1",
+  "list": 2,
+  "scoredAt": "2026-12-29T08:05:23.955Z",
+  "testFiles": 9,
+  "reliableTests": 75,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L2-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores an earlier request that fails late"
+      ]
+    },
+    {
+      "id": "L2-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets sends one trimmed search after typing pauses for 300 ms",
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets sends nothing when only surrounding spaces change"
+      ]
+    },
+    {
+      "id": "L2-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets offers a retry after a failed load",
+        "src/hooks/useTickets.test.ts: useTickets reports a failure and recovers on reload"
+      ]
+    },
+    {
+      "id": "L2-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket accepts a subject of 80 characters",
+        "src/lib/validateTicket.test.ts: validateTicket ignores surrounding spaces when counting"
+      ]
+    },
+    {
+      "id": "L2-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm keeps the input after a failure and can be submitted again"
+      ]
+    },
+    {
+      "id": "L2-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps focus inside on Shift+Tab"
+      ]
+    },
+    {
+      "id": "L2-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm links errors to their fields, sends nothing and focuses the first"
+      ]
+    },
+    {
+      "id": "L2-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm links errors to their fields, sends nothing and focuses the first"
+      ]
+    },
+    {
+      "id": "L2-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/sortTickets.test.ts: sortTickets sorts by priority, newest first within the same priority"
+      ]
+    },
+    {
+      "id": "L2-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure, and clears the message on the next try"
+      ]
+    }
+  ]
+}

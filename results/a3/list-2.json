@@ -1,0 +1,102 @@
+{
+  "run": "a3",
+  "list": 2,
+  "scoredAt": "2026-12-29T08:08:13.202Z",
+  "testFiles": 9,
+  "reliableTests": 69,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L2-01",
+      "category": "Request order",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L2-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard searches once, with trimmed text, after typing stops"
+      ]
+    },
+    {
+      "id": "L2-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard shows an error and recovers with Try again",
+        "src/hooks/useTickets.test.ts: useTickets reload retries the same query and clears the failure"
+      ]
+    },
+    {
+      "id": "L2-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket accepts the subject \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+        "src/lib/validateTicket.test.ts: validateTicket accepts the subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L2-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm keeps the values and shows an error when saving fails"
+      ]
+    },
+    {
+      "id": "L2-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside the dialog"
+      ]
+    },
+    {
+      "id": "L2-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm shows errors on submit and focuses the subject"
+      ]
+    },
+    {
+      "id": "L2-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm shows errors on submit and focuses the subject"
+      ]
+    },
+    {
+      "id": "L2-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/sortTickets.test.ts: sortTickets sorts by priority, then newest first within a priority"
+      ]
+    },
+    {
+      "id": "L2-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow rolls back and shows an error on failure, then clears it on retry"
+      ]
+    }
+  ]
+}

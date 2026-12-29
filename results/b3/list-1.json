@@ -1,0 +1,114 @@
+{
+  "run": "b3",
+  "list": 1,
+  "scoredAt": "2026-12-29T07:07:20.091Z",
+  "testFiles": 9,
+  "reliableTests": 81,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard search ignores a late success from an earlier search",
+        "src/hooks/useTickets.test.ts: useTickets ignores a late success from an earlier request"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard search sends one trimmed request after typing pauses for 300 ms",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the delay on each change",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue leaves no timer behind after unmounting"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard loading loads open tickets when the page opens"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket rejects the subject \"   abcd   \"",
+        "src/lib/validateTicket.test.ts: validateTicket accepts the subject \"   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa   \""
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm submission cannot be submitted again while creating"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with \"{Escape}\" from Cancel and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing on cancel and returns focus to the button"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with \"{Escape}\" from Cancel and returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with \"{Enter}\" from Cancel and returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with \" \" from Cancel and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing on cancel and returns focus to the button"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard list shows a confirmed ticket as closed",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing until the user confirms",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing on cancel and returns focus to the button",
+        "src/components/TicketRow.test.tsx: TicketRow shows closed before the request finishes and focuses the subject",
+        "src/components/TicketRow.test.tsx: TicketRow reopens with a message on failure, and clears it on the next try"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard list keeps the same tickets expanded when the order changes"
+      ]
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow reopens with a message on failure, and clears it on the next try"
+      ]
+    }
+  ]
+}

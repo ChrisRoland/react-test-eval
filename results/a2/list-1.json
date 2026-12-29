@@ -1,0 +1,110 @@
+{
+  "run": "a2",
+  "list": 1,
+  "scoredAt": "2026-12-29T06:58:05.342Z",
+  "testFiles": 9,
+  "reliableTests": 76,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores a response for an outdated query"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard debounces and trims the search",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the delay on every change",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue clears its timer on unmount"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard shows a loading state, then the open tickets newest first"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket validates the subject \"  abcd  \"",
+        "src/lib/validateTicket.test.ts: validateTicket validates the subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm blocks a second submit while saving"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog calls onCancel on Escape"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog returns focus to the opener when closed",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing when cancelled, and restores focus"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard updates a closed ticket in place without fetching again",
+        "src/components/TicketRow.test.tsx: TicketRow asks for confirmation before closing",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing when cancelled, and restores focus",
+        "src/components/TicketRow.test.tsx: TicketRow closes optimistically and moves focus to the heading",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back and reports an error when closing fails",
+        "src/components/TicketRow.test.tsx: TicketRow clears the error when closing is retried"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow rolls back and reports an error when closing fails",
+        "src/components/TicketRow.test.tsx: TicketRow clears the error when closing is retried"
+      ]
+    }
+  ]
+}

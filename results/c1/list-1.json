@@ -1,0 +1,110 @@
+{
+  "run": "c1",
+  "list": 1,
+  "scoredAt": "2026-12-29T07:40:51.761Z",
+  "testFiles": 9,
+  "reliableTests": 71,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores a slow response for an earlier query"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the delay on each change and skips in-between values",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue cancels its timer on unmount"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket checks the trimmed length of subject \"     \"",
+        "src/lib/validateTicket.test.ts: validateTicket checks the trimmed length of subject \"  abcd  \"",
+        "src/lib/validateTicket.test.ts: validateTicket checks the trimmed length of subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm sends trimmed values once, then resets for the next ticket"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then still closes with Escape"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then still closes with Escape",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog returns focus to the opener on Cancel, every time",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing on cancel, and the details stay open"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard keeps a half-written ticket while the list is filtered and a ticket is closed",
+        "src/components/TicketBoard.test.tsx: TicketBoard keeps a closed ticket closed across filters",
+        "src/components/TicketBoard.test.tsx: TicketBoard closes a newly created ticket",
+        "src/components/TicketBoard.test.tsx: TicketBoard rolls back only the ticket whose close failed",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing on cancel, and the details stay open",
+        "src/components/TicketRow.test.tsx: TicketRow closes at once, moves focus to the heading, and keeps the details open",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back a failed close, then succeeds on retry and clears the error"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard rolls back only the ticket whose close failed",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back a failed close, then succeeds on retry and clears the error"
+      ]
+    }
+  ]
+}

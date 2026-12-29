@@ -1,0 +1,105 @@
+{
+  "run": "c2",
+  "list": 2,
+  "scoredAt": "2026-12-29T08:07:32.391Z",
+  "testFiles": 9,
+  "reliableTests": 60,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L2-01",
+      "category": "Request order",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L2-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard combines search, status and sort, each surviving changes to the others"
+      ]
+    },
+    {
+      "id": "L2-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard retries a failed load with the filters intact",
+        "src/hooks/useTickets.test.ts: useTickets recovers from a failure on reload"
+      ]
+    },
+    {
+      "id": "L2-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket subject \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+        "src/lib/validateTicket.test.ts: validateTicket subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L2-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm keeps what was typed after a failure so it can be retried",
+        "src/components/NewTicketForm.test.tsx: NewTicketForm does not erase a next ticket typed while the first is saving"
+      ]
+    },
+    {
+      "id": "L2-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then Escape returns focus to the opener"
+      ]
+    },
+    {
+      "id": "L2-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm focuses each invalid field in turn and clears errors as they are fixed"
+      ]
+    },
+    {
+      "id": "L2-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm focuses each invalid field in turn and clears errors as they are fixed"
+      ]
+    },
+    {
+      "id": "L2-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard combines search, status and sort, each surviving changes to the others",
+        "src/components/TicketBoard.test.tsx: TicketBoard keeps a row expanded through re-sorting and creating a ticket",
+        "src/lib/sortTickets.test.ts: sortTickets orders by priority, newest first within one priority"
+      ]
+    },
+    {
+      "id": "L2-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow rolls back a failed close, and a retry clears the error"
+      ]
+    }
+  ]
+}

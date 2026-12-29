@@ -1,0 +1,18 @@
+{
+  "run": "a1",
+  "startedAt": "2026-12-28T19:56:28.703Z",
+  "claudeCode": "2.1.358 (Claude Code)",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "effort": "medium",
+  "minutes": 1.5,
+  "turns": 30,
+  "inputTokens": 166922,
+  "outputTokens": 14937,
+  "estimatedCostUsd": 0.3,
+  "refused": [
+    "Bash: cat package.json vite.config.ts tsconfig.json; cd src; for f in api.ts main.tsx test/setup.ts lib/* hooks/* components/*; do echo \"=== $f\"; cat $f; done"
+  ],
+  "sawTestKit": false
+}

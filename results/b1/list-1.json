@@ -1,0 +1,112 @@
+{
+  "run": "b1",
+  "list": 1,
+  "scoredAt": "2026-12-29T06:54:42.385Z",
+  "testFiles": 9,
+  "reliableTests": 75,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets ignores a late response to an earlier request",
+        "src/hooks/useTickets.test.ts: useTickets ignores an earlier request that succeeds late"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets sends one trimmed search after typing pauses for 300 ms",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the delay on every change"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets loads open tickets when the page opens",
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets offers a retry after a failed load"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket ignores surrounding spaces when counting"
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm cannot be submitted again while creating"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with {Escape} from Cancel and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing on cancel and returns focus to the button"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with {Escape} from Cancel and returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with {Enter} from Cancel and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing on cancel and returns focus to the button"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: closing and creating shows a ticket as closed straight away",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing until confirmed",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing on cancel and returns focus to the button",
+        "src/components/TicketRow.test.tsx: TicketRow shows closed before the request finishes and focuses the subject",
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure, and clears the message on the next try"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard: finding tickets sorts by priority and keeps the same tickets expanded"
+      ]
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure, and clears the message on the next try"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "confirmedAt": "2026-12-29T11:01:25.989Z",
+  "problems": [
+    {
+      "shouldDo": "1: a closed ticket stays closed when an older list response arrives",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "2: the page says it is loading after the filter is switched away and back",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "3: a malformed email address is rejected",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "4: Escape closes the dialog after a click on the dialog's text",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "5: typing a space restarts the 300 ms wait before a search",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "6: text typed while a ticket is saving is kept",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "7: the created date is the date in the user's time zone",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "8: three emoji are too short for a subject",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "9: a failed close is reported after the filter has changed",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "10: keyboard focus is kept after \"Try again\"",
+      "appGetsItWrong": true
+    },
+    {
+      "shouldDo": "11: open details stay open after a failed refresh",
+      "appGetsItWrong": true
+    }
+  ],
+  "fixes": [
+    {
+      "run": "c2",
+      "bug": "L1-09",
+      "test": "keeps a row expanded through re-sorting and creating a ticket",
+      "line": "expect(row(INVOICE).getByText('mina@example.com')).toBeInTheDocument()",
+      "asWritten": "passed",
+      "withOneMoreLine": "failed",
+      "onTheOriginalApp": "passed"
+    },
+    {
+      "run": "a3",
+      "bug": "L2-01",
+      "test": "ignores a stale request that rejects late",
+      "line": "expect(result.current.isLoading).toBe(false)",
+      "asWritten": "passed",
+      "withOneMoreLine": "failed",
+      "onTheOriginalApp": "passed"
+    }
+  ]
+}

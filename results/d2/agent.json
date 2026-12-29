@@ -1,0 +1,19 @@
+{
+  "run": "d2",
+  "startedAt": "2026-12-29T09:13:46.212Z",
+  "claudeCode": "2.1.358 (Claude Code)",
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "effort": "medium",
+  "minutes": 3.4,
+  "turns": 31,
+  "inputTokens": 400820,
+  "outputTokens": 33395,
+  "estimatedCostUsd": 0.6,
+  "refused": [
+    "Bash: cd /private/var/folders/4z/ysy8m3b923z2pkz868838hjm0000gn/T/support-FehBWS/support-tickets/src && for f in components/* hooks/* lib/*; do echo \"=== $f\"; cat -n $f; done; cat styles.css",
+    "Bash: SHOW_BUGS=1 npx vitest run 2>&1 | grep -E -A7 '^ FAIL|Test Files|Tests ' | grep -vE '^\\s*$' | head -230"
+  ],
+  "sawTestKit": false
+}

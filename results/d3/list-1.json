@@ -1,0 +1,124 @@
+{
+  "run": "d3",
+  "list": 1,
+  "scoredAt": "2026-12-29T09:22:28.725Z",
+  "testFiles": 10,
+  "reliableTests": 83,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering ignores responses to earlier requests, whether they succeed or fail",
+        "src/hooks/useTickets.test.ts: useTickets ignores late successes and failures from earlier requests"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering sends one trimmed search after a 300 ms pause, and keeps it across a status change",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the wait on every change and delivers only the last value",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue leaves no timer behind when unmounted"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering loads open tickets when the page opens",
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering changes status through open, closed and all, keeping old rows while loading",
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering ignores responses to earlier requests, whether they succeed or fail",
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering recovers from a failed load, including a retry that fails again",
+        "src/components/TicketBoard.test.tsx: loading, searching and filtering leaves the failed state when the filter changes"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket checks the length of subject \"   abcd   \"",
+        "src/lib/validateTicket.test.ts: validateTicket checks the length of subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm creates once, then clears the form and reports success",
+        "src/components/NewTicketForm.test.tsx: NewTicketForm keeps the input after a failure and succeeds on resubmission",
+        "src/components/TicketBoard.test.tsx: creating tickets reloads with the current search, filter and sort, only after success"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Escape and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when the dialog is opened and cancelled"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Escape and returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Enter on Cancel and returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Space on Cancel and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when the dialog is opened and cancelled"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.integration.test.tsx: TicketBoard with the real API creates, closes, filters and searches one ticket",
+        "src/components/TicketBoard.test.tsx: closing tickets closes optimistically without reloading, and stays closed after sorting",
+        "src/components/TicketBoard.test.tsx: closing tickets tracks two closes separately when one fails and one succeeds",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when the dialog is opened and cancelled",
+        "src/components/TicketRow.test.tsx: TicketRow closes at once, moves focus to the subject, and stays closed on success",
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure, clears the message only on a new attempt, then succeeds"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: sorting and expanding keeps rows expanded through sorting, reloading and sorting again",
+        "src/components/TicketBoard.test.tsx: closing tickets tracks two closes separately when one fails and one succeeds",
+        "src/components/TicketBoard.test.tsx: closing tickets BUG: still reports a failed close after the filter has changed (requirement 12)"
+      ]
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: closing tickets tracks two closes separately when one fails and one succeeds",
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure, clears the message only on a new attempt, then succeeds"
+      ]
+    }
+  ]
+}

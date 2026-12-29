@@ -1,0 +1,108 @@
+{
+  "run": "c2",
+  "list": 1,
+  "scoredAt": "2026-12-29T07:45:08.962Z",
+  "testFiles": 9,
+  "reliableTests": 60,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useTickets.test.ts: useTickets ignores a slow response for a query that has been replaced"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue waits for a quiet period, restarting on every change, and keeps working afterwards"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard loads the open tickets, newest first"
+      ]
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket subject \"   abcd   \"",
+        "src/lib/validateTicket.test.ts: validateTicket subject \"  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  \""
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm saves trimmed values, resets, and starts the next ticket clean",
+        "src/components/NewTicketForm.test.tsx: NewTicketForm creates only one ticket if submitted again while saving"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then Escape returns focus to the opener"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside, then Escape returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog can be cancelled, reopened and confirmed",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing when cancelled"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard keeps a ticket closed across filter changes and later creations",
+        "src/components/TicketBoard.test.tsx: TicketBoard can create a ticket, close it and find it under Closed",
+        "src/components/TicketRow.test.tsx: TicketRow closes after confirmation, keeping the details open and moving focus to the title",
+        "src/components/TicketRow.test.tsx: TicketRow does nothing when cancelled",
+        "src/components/TicketRow.test.tsx: TicketRow rolls back a failed close, and a retry clears the error"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow rolls back a failed close, and a retry clears the error"
+      ]
+    }
+  ]
+}

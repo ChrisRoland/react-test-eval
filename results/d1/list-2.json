@@ -1,0 +1,118 @@
+{
+  "run": "d1",
+  "list": 2,
+  "scoredAt": "2026-12-29T09:13:44.470Z",
+  "testFiles": 9,
+  "reliableTests": 88,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L2-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: search ignores older responses that arrive late, including failures",
+        "src/hooks/useTickets.test.ts: useTickets ignores earlier responses, whether they succeed or fail"
+      ]
+    },
+    {
+      "id": "L2-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: search waits for a 300 ms pause, then sends one trimmed request",
+        "src/components/TicketBoard.test.tsx: search sends nothing for only spaces, or for text undone within the pause",
+        "src/components/TicketBoard.test.tsx: search BUG: counts typing a space as typing"
+      ]
+    },
+    {
+      "id": "L2-03",
+      "category": "Loading, empty and error states",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: loading and counting fails, retries, fails again, then succeeds",
+        "src/components/TicketBoard.test.tsx: loading and counting retries with the current search and filter, and keeps sort order",
+        "src/components/TicketBoard.test.tsx: loading and counting leaves the error behind when the filter changes",
+        "src/components/TicketBoard.test.tsx: creating keeps the success message when the reload fails, and recovers",
+        "src/hooks/useTickets.test.ts: useTickets reports a failure, then recovers on reload"
+      ]
+    },
+    {
+      "id": "L2-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket subject \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"",
+        "src/lib/validateTicket.test.ts: validateTicket subject \"  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  \""
+      ]
+    },
+    {
+      "id": "L2-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm keeps the input after a failure and succeeds on a second try",
+        "src/components/NewTicketForm.test.tsx: NewTicketForm BUG: does not silently discard text typed while saving"
+      ]
+    },
+    {
+      "id": "L2-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog keeps Tab and Shift+Tab inside"
+      ]
+    },
+    {
+      "id": "L2-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm walks through fixing and breaking each field after a failed submit"
+      ]
+    },
+    {
+      "id": "L2-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm walks through fixing and breaking each field after a failed submit",
+        "src/components/NewTicketForm.test.tsx: NewTicketForm drops an old result message when the next submit is invalid or pending"
+      ]
+    },
+    {
+      "id": "L2-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: loading and counting retries with the current search and filter, and keeps sort order",
+        "src/components/TicketBoard.test.tsx: sorting and details keeps the same tickets expanded through sorting, searching and reloading",
+        "src/components/TicketBoard.test.tsx: sorting and details applies the chosen sort to results that arrive later",
+        "src/components/TicketBoard.test.tsx: closing closes one ticket without reloading or disturbing the others",
+        "src/components/TicketBoard.test.tsx: creating reloads only after success, keeping filter, search, sort and expanded rows",
+        "src/lib/sortTickets.test.ts: sortTickets sorts high, normal, low, newest first within a priority"
+      ]
+    },
+    {
+      "id": "L2-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: closing handles two closes at once where only one fails",
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure, then clears the message on the next try"
+      ]
+    }
+  ]
+}

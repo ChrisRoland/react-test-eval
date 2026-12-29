@@ -1,0 +1,112 @@
+{
+  "run": "b2",
+  "list": 1,
+  "scoredAt": "2026-12-29T07:01:32.752Z",
+  "testFiles": 9,
+  "reliableTests": 82,
+  "failingTests": [],
+  "flakyTests": [],
+  "changedSource": [],
+  "bugs": [
+    {
+      "id": "L1-01",
+      "category": "Request order",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard loading ignores a response to an earlier filter",
+        "src/components/TicketBoard.test.tsx: TicketBoard search ignores a response to an earlier search",
+        "src/hooks/useTickets.test.ts: useTickets ignores a late success from an earlier request"
+      ]
+    },
+    {
+      "id": "L1-02",
+      "category": "Search input",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard search sends one request once typing has paused for 300 ms",
+        "src/hooks/useDebouncedValue.test.ts: useDebouncedValue restarts the delay on every change"
+      ]
+    },
+    {
+      "id": "L1-03",
+      "category": "Loading, empty and error states",
+      "caught": false,
+      "how": null,
+      "failedTests": []
+    },
+    {
+      "id": "L1-04",
+      "category": "Validation limits",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/lib/validateTicket.test.ts: validateTicket does not count spaces around the subject"
+      ]
+    },
+    {
+      "id": "L1-05",
+      "category": "Submitting",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/NewTicketForm.test.tsx: NewTicketForm submission cannot be submitted again while creating"
+      ]
+    },
+    {
+      "id": "L1-06",
+      "category": "Keyboard",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Escape and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when cancelled by Escape"
+      ]
+    },
+    {
+      "id": "L1-07",
+      "category": "Focus",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Escape and returns focus to the opener",
+        "src/components/ConfirmDialog.test.tsx: ConfirmDialog cancels with Enter on Cancel and returns focus to the opener",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when cancelled by click",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when cancelled by Escape"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "category": "Screen reader text",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard list keeps a closed ticket on screen and marks it Closed",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing until the user confirms",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when cancelled by click",
+        "src/components/TicketRow.test.tsx: TicketRow sends nothing when cancelled by Escape",
+        "src/components/TicketRow.test.tsx: TicketRow shows closed before the request ends and focuses the subject",
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure and clears the message on the next attempt"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "category": "List order and identity",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketBoard.test.tsx: TicketBoard list keeps the same tickets expanded when the order changes"
+      ]
+    },
+    {
+      "id": "L1-10",
+      "category": "Optimistic update",
+      "caught": true,
+      "how": "test failed",
+      "failedTests": [
+        "src/components/TicketRow.test.tsx: TicketRow reopens on failure and clears the message on the next attempt"
+      ]
+    }
+  ]
+}
