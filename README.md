@@ -15,7 +15,7 @@ The write-up is here: [ADD ARTICLE LINK]
 
 Prompt D was written after the other runs were scored on both bug lists, so its first number isn't a fair comparison.
 
-Every run used Claude Code 2.1.358 with Claude Sonnet 5.6 at medium effort, on 28 and 29 December 2026. `results/report.md` has the details of each run.
+Every run used Claude Code 2.1.358 with Claude Sonnet 5.6 at medium effort. `results/report.md` has the details of each run.
 
 ## What's in here
 
