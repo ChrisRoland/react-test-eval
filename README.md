@@ -2,7 +2,7 @@
 
 How many bugs do an AI agent's tests catch in a small React app? This repo has the app, 20 seeded bugs, four prompts, all 12 runs and the scripts that score them.
 
-The write-up is here: [ADD ARTICLE LINK]
+The write-up is here: [ARTICLE](https://medium.com/@chrisebuberoland/evaluating-ai-generated-unit-tests-in-react-1f9dee4ee8d7?postPublishedType=initial)
 
 ## Results
 
